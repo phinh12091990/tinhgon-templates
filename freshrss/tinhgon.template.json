@@ -1,0 +1,16 @@
+{
+  "slug": "freshrss",
+  "name": "FreshRSS",
+  "description": "Trình đọc RSS tự host, nhẹ, hỗ trợ nhiều người dùng + API cho app di động. (⚠ dữ liệu reset khi Redeploy — xem README)",
+  "category": "Đọc tin",
+  "icon": "📰",
+  "repo": "https://github.com/phinh12091990/tinhgon-templates",
+  "tag": "v1",
+  "subdir": "freshrss",
+  "dbNeed": "sqlite-embed",
+  "defaultResources": {
+    "cpu": 0.5,
+    "ramMb": 512
+  },
+  "envSpec": []
+}

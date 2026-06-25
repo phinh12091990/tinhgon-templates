@@ -1,0 +1,8 @@
+# CyberChef — tinhgon template (image-mode: platform PULL ảnh, KHÔNG build)
+# Platform tự inject Traefik + tensorship-net + env; KHÔNG khai traefik labels ở đây.
+services:
+  app:
+    image: mpepping/cyberchef:latest
+    restart: unless-stopped
+    ports:
+      - "8000:8000"   # host-side bị strip; container-side 8000 = cổng Traefik route tới

@@ -1,0 +1,16 @@
+{
+  "slug": "uptime-kuma",
+  "name": "Uptime Kuma",
+  "description": "Theo dõi uptime website/API/cổng, gửi cảnh báo, trang status đẹp. (⚠ dữ liệu reset khi Redeploy — xem README)",
+  "category": "Giám sát",
+  "icon": "📈",
+  "repo": "https://github.com/phinh12091990/tinhgon-templates",
+  "tag": "v1",
+  "subdir": "uptime-kuma",
+  "dbNeed": "sqlite-embed",
+  "defaultResources": {
+    "cpu": 0.5,
+    "ramMb": 512
+  },
+  "envSpec": []
+}

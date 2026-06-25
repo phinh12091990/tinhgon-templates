@@ -1,0 +1,14 @@
+# Vaultwarden — tinhgon template (image-mode: platform PULL ảnh, KHÔNG build)
+# Platform tự inject Traefik + tensorship-net + env; KHÔNG khai traefik labels ở đây.
+# ⚠ Volume 'vw_data' BỊ XÓA khi Redeploy (compose down -v). Data sống qua restart/reboot, mất khi redeploy.
+services:
+  app:
+    image: vaultwarden/server:latest
+    restart: unless-stopped
+    ports:
+      - "80:80"   # host-side bị strip; container-side 80 = cổng Traefik route tới
+    volumes:
+      - vw_data:/data
+
+volumes:
+  vw_data:

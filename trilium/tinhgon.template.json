@@ -1,0 +1,16 @@
+{
+  "slug": "trilium",
+  "name": "Trilium Notes",
+  "description": "Ứng dụng ghi chú phân cấp dạng cây, mạnh cho xây dựng cơ sở tri thức cá nhân. (⚠ dữ liệu reset khi Redeploy — xem README)",
+  "category": "Ghi chú",
+  "icon": "🧠",
+  "repo": "https://github.com/phinh12091990/tinhgon-templates",
+  "tag": "v1",
+  "subdir": "trilium",
+  "dbNeed": "sqlite-embed",
+  "defaultResources": {
+    "cpu": 0.5,
+    "ramMb": 512
+  },
+  "envSpec": []
+}

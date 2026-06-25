@@ -1,0 +1,14 @@
+# Uptime Kuma — tinhgon template (image-mode: platform PULL ảnh, KHÔNG build)
+# Platform tự inject Traefik + tensorship-net + env; KHÔNG khai traefik labels ở đây.
+# ⚠ Volume 'kuma_data' BỊ XÓA khi Redeploy (compose down -v). Data sống qua restart/reboot, mất khi redeploy.
+services:
+  app:
+    image: louislam/uptime-kuma:1
+    restart: unless-stopped
+    ports:
+      - "3001:3001"   # host-side bị strip; container-side 3001 = cổng Traefik route tới
+    volumes:
+      - kuma_data:/app/data
+
+volumes:
+  kuma_data:

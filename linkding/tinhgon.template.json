@@ -1,0 +1,29 @@
+{
+  "slug": "linkding",
+  "name": "Linkding",
+  "description": "Quản lý bookmark tự host, gọn nhẹ, có tag + tìm kiếm + import/export. (⚠ dữ liệu reset khi Redeploy — xem README)",
+  "category": "Bookmark",
+  "icon": "🔖",
+  "repo": "https://github.com/phinh12091990/tinhgon-templates",
+  "tag": "v1",
+  "subdir": "linkding",
+  "dbNeed": "sqlite-embed",
+  "defaultResources": {
+    "cpu": 0.5,
+    "ramMb": 512
+  },
+  "envSpec": [
+    {
+      "key": "LD_SUPERUSER_NAME",
+      "prompt": "Tên đăng nhập admin",
+      "generate": false,
+      "default": "admin"
+    },
+    {
+      "key": "LD_SUPERUSER_PASSWORD",
+      "prompt": "Mật khẩu admin",
+      "generate": true,
+      "comment": "Để trống sẽ tự sinh mật khẩu mạnh."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "librespeed",
+  "name": "LibreSpeed",
+  "description": "Tự host trang đo tốc độ mạng (speedtest), nhẹ, không cần Flash/Java.",
+  "category": "Tiện ích",
+  "icon": "🚀",
+  "repo": "https://github.com/phinh12091990/tinhgon-templates",
+  "tag": "v1",
+  "subdir": "librespeed",
+  "dbNeed": "none",
+  "defaultResources": {
+    "cpu": 0.25,
+    "ramMb": 256
+  },
+  "envSpec": []
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "gitea",
+  "name": "Gitea",
+  "description": "Máy chủ Git tự host nhẹ (giống GitHub thu nhỏ): repo, issue, PR, wiki. (⚠ dữ liệu reset khi Redeploy — xem README)",
+  "category": "Lập trình",
+  "icon": "🍵",
+  "repo": "https://github.com/phinh12091990/tinhgon-templates",
+  "tag": "v1",
+  "subdir": "gitea",
+  "dbNeed": "sqlite-embed",
+  "defaultResources": {
+    "cpu": 0.5,
+    "ramMb": 1024
+  },
+  "envSpec": []
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "n8n",
+  "name": "n8n",
+  "description": "Nền tảng tự động hoá workflow (no-code/low-code), nối API và dịch vụ với nhau. (⚠ dữ liệu reset khi Redeploy — xem README)",
+  "category": "Tự động hoá",
+  "icon": "🔗",
+  "repo": "https://github.com/phinh12091990/tinhgon-templates",
+  "tag": "v1",
+  "subdir": "n8n",
+  "dbNeed": "sqlite-embed",
+  "defaultResources": {
+    "cpu": 0.5,
+    "ramMb": 1024
+  },
+  "envSpec": []
+}

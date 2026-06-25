@@ -1,0 +1,16 @@
+{
+  "slug": "memos",
+  "name": "Memos",
+  "description": "Ghi chú nhanh kiểu dòng thời gian (Markdown), nhẹ, tự host. (⚠ dữ liệu reset khi Redeploy — xem README)",
+  "category": "Ghi chú",
+  "icon": "📝",
+  "repo": "https://github.com/phinh12091990/tinhgon-templates",
+  "tag": "v1",
+  "subdir": "memos",
+  "dbNeed": "sqlite-embed",
+  "defaultResources": {
+    "cpu": 0.5,
+    "ramMb": 512
+  },
+  "envSpec": []
+}

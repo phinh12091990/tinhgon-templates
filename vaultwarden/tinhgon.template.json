@@ -1,0 +1,23 @@
+{
+  "slug": "vaultwarden",
+  "name": "Vaultwarden",
+  "description": "Máy chủ quản lý mật khẩu tương thích Bitwarden, nhẹ, viết bằng Rust. (⚠ dữ liệu reset khi Redeploy — xem README)",
+  "category": "Bảo mật",
+  "icon": "🔐",
+  "repo": "https://github.com/phinh12091990/tinhgon-templates",
+  "tag": "v1",
+  "subdir": "vaultwarden",
+  "dbNeed": "sqlite-embed",
+  "defaultResources": {
+    "cpu": 0.5,
+    "ramMb": 512
+  },
+  "envSpec": [
+    {
+      "key": "ADMIN_TOKEN",
+      "prompt": "Admin token (mở trang /admin)",
+      "generate": true,
+      "comment": "Để trống sẽ tự sinh chuỗi ngẫu nhiên an toàn."
+    }
+  ]
+}

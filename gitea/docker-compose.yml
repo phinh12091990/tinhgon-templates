@@ -1,0 +1,17 @@
+# Gitea — tinhgon template (image-mode: platform PULL ảnh, KHÔNG build)
+# Platform tự inject Traefik + tensorship-net + env; KHÔNG khai traefik labels ở đây.
+# ⚠ Volume 'gitea_data' BỊ XÓA khi Redeploy (compose down -v). Data sống qua restart/reboot, mất khi redeploy.
+services:
+  app:
+    image: gitea/gitea:latest
+    restart: unless-stopped
+    ports:
+      - "3000:3000"   # host-side bị strip; container-side 3000 = cổng Traefik route tới
+    environment:
+      GITEA__database__DB_TYPE: "sqlite3"
+      GITEA__database__PATH: "/data/gitea/gitea.db"
+    volumes:
+      - gitea_data:/data
+
+volumes:
+  gitea_data:

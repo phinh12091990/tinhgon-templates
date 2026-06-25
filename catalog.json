@@ -1,0 +1,156 @@
+[
+  {
+    "slug": "whoami",
+    "name": "Whoami (test)",
+    "description": "Trang test hiển thị thông tin request — dùng để kiểm tra deploy + routing Traefik.",
+    "category": "Tiện ích",
+    "icon": "🧪",
+    "dbNeed": "none",
+    "repo": "https://github.com/phinh12091990/tinhgon-templates",
+    "tag": "v1",
+    "subdir": "whoami"
+  },
+  {
+    "slug": "it-tools",
+    "name": "IT-Tools",
+    "description": "Bộ công cụ cho dev: encode/decode, hash, JWT, regex, màu... chạy hoàn toàn trong trình duyệt.",
+    "category": "Tiện ích",
+    "icon": "🛠️",
+    "dbNeed": "none",
+    "repo": "https://github.com/phinh12091990/tinhgon-templates",
+    "tag": "v1",
+    "subdir": "it-tools"
+  },
+  {
+    "slug": "stirling-pdf",
+    "name": "Stirling PDF",
+    "description": "Công cụ xử lý PDF: gộp, tách, xoay, nén, OCR, đổi định dạng — chạy cục bộ, không gửi file ra ngoài.",
+    "category": "Tiện ích",
+    "icon": "📄",
+    "dbNeed": "none",
+    "repo": "https://github.com/phinh12091990/tinhgon-templates",
+    "tag": "v1",
+    "subdir": "stirling-pdf"
+  },
+  {
+    "slug": "excalidraw",
+    "name": "Excalidraw",
+    "description": "Bảng vẽ whiteboard phong cách viết tay — vẽ sơ đồ, wireframe. Lưu cục bộ trên trình duyệt.",
+    "category": "Tiện ích",
+    "icon": "✏️",
+    "dbNeed": "none",
+    "repo": "https://github.com/phinh12091990/tinhgon-templates",
+    "tag": "v1",
+    "subdir": "excalidraw"
+  },
+  {
+    "slug": "cyberchef",
+    "name": "CyberChef",
+    "description": "“Dao đa năng” xử lý dữ liệu: mã hoá, giải mã, format, phân tích — của GCHQ.",
+    "category": "Tiện ích",
+    "icon": "🔬",
+    "dbNeed": "none",
+    "repo": "https://github.com/phinh12091990/tinhgon-templates",
+    "tag": "v1",
+    "subdir": "cyberchef"
+  },
+  {
+    "slug": "librespeed",
+    "name": "LibreSpeed",
+    "description": "Tự host trang đo tốc độ mạng (speedtest), nhẹ, không cần Flash/Java.",
+    "category": "Tiện ích",
+    "icon": "🚀",
+    "dbNeed": "none",
+    "repo": "https://github.com/phinh12091990/tinhgon-templates",
+    "tag": "v1",
+    "subdir": "librespeed"
+  },
+  {
+    "slug": "uptime-kuma",
+    "name": "Uptime Kuma",
+    "description": "Theo dõi uptime website/API/cổng, gửi cảnh báo, trang status đẹp. (⚠ dữ liệu reset khi Redeploy — xem README)",
+    "category": "Giám sát",
+    "icon": "📈",
+    "dbNeed": "sqlite-embed",
+    "repo": "https://github.com/phinh12091990/tinhgon-templates",
+    "tag": "v1",
+    "subdir": "uptime-kuma"
+  },
+  {
+    "slug": "vaultwarden",
+    "name": "Vaultwarden",
+    "description": "Máy chủ quản lý mật khẩu tương thích Bitwarden, nhẹ, viết bằng Rust. (⚠ dữ liệu reset khi Redeploy — xem README)",
+    "category": "Bảo mật",
+    "icon": "🔐",
+    "dbNeed": "sqlite-embed",
+    "repo": "https://github.com/phinh12091990/tinhgon-templates",
+    "tag": "v1",
+    "subdir": "vaultwarden"
+  },
+  {
+    "slug": "gitea",
+    "name": "Gitea",
+    "description": "Máy chủ Git tự host nhẹ (giống GitHub thu nhỏ): repo, issue, PR, wiki. (⚠ dữ liệu reset khi Redeploy — xem README)",
+    "category": "Lập trình",
+    "icon": "🍵",
+    "dbNeed": "sqlite-embed",
+    "repo": "https://github.com/phinh12091990/tinhgon-templates",
+    "tag": "v1",
+    "subdir": "gitea"
+  },
+  {
+    "slug": "memos",
+    "name": "Memos",
+    "description": "Ghi chú nhanh kiểu dòng thời gian (Markdown), nhẹ, tự host. (⚠ dữ liệu reset khi Redeploy — xem README)",
+    "category": "Ghi chú",
+    "icon": "📝",
+    "dbNeed": "sqlite-embed",
+    "repo": "https://github.com/phinh12091990/tinhgon-templates",
+    "tag": "v1",
+    "subdir": "memos"
+  },
+  {
+    "slug": "linkding",
+    "name": "Linkding",
+    "description": "Quản lý bookmark tự host, gọn nhẹ, có tag + tìm kiếm + import/export. (⚠ dữ liệu reset khi Redeploy — xem README)",
+    "category": "Bookmark",
+    "icon": "🔖",
+    "dbNeed": "sqlite-embed",
+    "repo": "https://github.com/phinh12091990/tinhgon-templates",
+    "tag": "v1",
+    "subdir": "linkding"
+  },
+  {
+    "slug": "n8n",
+    "name": "n8n",
+    "description": "Nền tảng tự động hoá workflow (no-code/low-code), nối API và dịch vụ với nhau. (⚠ dữ liệu reset khi Redeploy — xem README)",
+    "category": "Tự động hoá",
+    "icon": "🔗",
+    "dbNeed": "sqlite-embed",
+    "repo": "https://github.com/phinh12091990/tinhgon-templates",
+    "tag": "v1",
+    "subdir": "n8n"
+  },
+  {
+    "slug": "trilium",
+    "name": "Trilium Notes",
+    "description": "Ứng dụng ghi chú phân cấp dạng cây, mạnh cho xây dựng cơ sở tri thức cá nhân. (⚠ dữ liệu reset khi Redeploy — xem README)",
+    "category": "Ghi chú",
+    "icon": "🧠",
+    "dbNeed": "sqlite-embed",
+    "repo": "https://github.com/phinh12091990/tinhgon-templates",
+    "tag": "v1",
+    "subdir": "trilium"
+  },
+  {
+    "slug": "freshrss",
+    "name": "FreshRSS",
+    "description": "Trình đọc RSS tự host, nhẹ, hỗ trợ nhiều người dùng + API cho app di động. (⚠ dữ liệu reset khi Redeploy — xem README)",
+    "category": "Đọc tin",
+    "icon": "📰",
+    "dbNeed": "sqlite-embed",
+    "repo": "https://github.com/phinh12091990/tinhgon-templates",
+    "tag": "v1",
+    "subdir": "freshrss"
+  }
+]

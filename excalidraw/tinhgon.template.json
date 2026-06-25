@@ -1,0 +1,16 @@
+{
+  "slug": "excalidraw",
+  "name": "Excalidraw",
+  "description": "Bảng vẽ whiteboard phong cách viết tay — vẽ sơ đồ, wireframe. Lưu cục bộ trên trình duyệt.",
+  "category": "Tiện ích",
+  "icon": "✏️",
+  "repo": "https://github.com/phinh12091990/tinhgon-templates",
+  "tag": "v1",
+  "subdir": "excalidraw",
+  "dbNeed": "none",
+  "defaultResources": {
+    "cpu": 0.25,
+    "ramMb": 256
+  },
+  "envSpec": []
+}

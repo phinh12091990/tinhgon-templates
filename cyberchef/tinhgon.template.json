@@ -1,0 +1,16 @@
+{
+  "slug": "cyberchef",
+  "name": "CyberChef",
+  "description": "“Dao đa năng” xử lý dữ liệu: mã hoá, giải mã, format, phân tích — của GCHQ.",
+  "category": "Tiện ích",
+  "icon": "🔬",
+  "repo": "https://github.com/phinh12091990/tinhgon-templates",
+  "tag": "v1",
+  "subdir": "cyberchef",
+  "dbNeed": "none",
+  "defaultResources": {
+    "cpu": 0.25,
+    "ramMb": 256
+  },
+  "envSpec": []
+}

@@ -1,0 +1,14 @@
+# Linkding — tinhgon template (image-mode: platform PULL ảnh, KHÔNG build)
+# Platform tự inject Traefik + tensorship-net + env; KHÔNG khai traefik labels ở đây.
+# ⚠ Volume 'linkding_data' BỊ XÓA khi Redeploy (compose down -v). Data sống qua restart/reboot, mất khi redeploy.
+services:
+  app:
+    image: sissbruecker/linkding:latest
+    restart: unless-stopped
+    ports:
+      - "9090:9090"   # host-side bị strip; container-side 9090 = cổng Traefik route tới
+    volumes:
+      - linkding_data:/etc/linkding/data
+
+volumes:
+  linkding_data:

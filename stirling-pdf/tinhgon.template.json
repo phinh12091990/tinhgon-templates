@@ -1,0 +1,16 @@
+{
+  "slug": "stirling-pdf",
+  "name": "Stirling PDF",
+  "description": "Công cụ xử lý PDF: gộp, tách, xoay, nén, OCR, đổi định dạng — chạy cục bộ, không gửi file ra ngoài.",
+  "category": "Tiện ích",
+  "icon": "📄",
+  "repo": "https://github.com/phinh12091990/tinhgon-templates",
+  "tag": "v1",
+  "subdir": "stirling-pdf",
+  "dbNeed": "none",
+  "defaultResources": {
+    "cpu": 0.5,
+    "ramMb": 1024
+  },
+  "envSpec": []
+}

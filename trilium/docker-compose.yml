@@ -1,0 +1,14 @@
+# Trilium Notes — tinhgon template (image-mode: platform PULL ảnh, KHÔNG build)
+# Platform tự inject Traefik + tensorship-net + env; KHÔNG khai traefik labels ở đây.
+# ⚠ Volume 'trilium_data' BỊ XÓA khi Redeploy (compose down -v). Data sống qua restart/reboot, mất khi redeploy.
+services:
+  app:
+    image: zadam/trilium:latest
+    restart: unless-stopped
+    ports:
+      - "8080:8080"   # host-side bị strip; container-side 8080 = cổng Traefik route tới
+    volumes:
+      - trilium_data:/home/node/trilium-data
+
+volumes:
+  trilium_data:

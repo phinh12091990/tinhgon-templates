@@ -1,0 +1,14 @@
+# Memos — tinhgon template (image-mode: platform PULL ảnh, KHÔNG build)
+# Platform tự inject Traefik + tensorship-net + env; KHÔNG khai traefik labels ở đây.
+# ⚠ Volume 'memos_data' BỊ XÓA khi Redeploy (compose down -v). Data sống qua restart/reboot, mất khi redeploy.
+services:
+  app:
+    image: neosmemo/memos:stable
+    restart: unless-stopped
+    ports:
+      - "5230:5230"   # host-side bị strip; container-side 5230 = cổng Traefik route tới
+    volumes:
+      - memos_data:/var/opt/memos
+
+volumes:
+  memos_data:
